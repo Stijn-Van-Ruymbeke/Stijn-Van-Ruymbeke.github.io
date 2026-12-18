@@ -7,6 +7,5 @@ excerpt: 'This paper examines, from a lawyer’s perspective, under what conditi
 date: 2026-10-28
 venue: 'Liber amicorum Marc Kruithof: het recht om te twijfelen aan doctrine'
 paperurl: 'http://hdl.handle.net/1854/LU-01M7SFZFQXCCBTN9DV408QDTC6'
-citation: 'Van Ruymbeke, S., & Baeck, J. (2026). Schadebegroting ex machina? Een eerste verkenning van het gebruik van artificiële intelligentie voor schadebegroting in het buitencontractueel aansprakelijkheidsrecht. In J. Tanghe, T. Verheyen, & J. De Bruyne (Eds.), Liber amicorum Marc Kruithof: Het recht om te twijfelen aan doctrine (pp. 617–634). Intersentia.
-'
+citation: 'Van Ruymbeke, S., & Baeck, J. (2026). Schadebegroting ex machina? Een eerste verkenning van het gebruik van artificiële intelligentie voor schadebegroting in het buitencontractueel aansprakelijkheidsrecht. In J. Tanghe, T. Verheyen, & J. De Bruyne (Eds.), Liber amicorum Marc Kruithof: Het recht om te twijfelen aan doctrine (pp. 617–634). Intersentia.'
 ---
